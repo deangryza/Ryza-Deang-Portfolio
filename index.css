@@ -287,7 +287,7 @@
     .project-title { font-size: 1.3rem; font-weight: 400; margin-bottom: .75rem; }
     .project-desc { font-size: .88rem; color: var(--muted); line-height: 1.8; }
 
-    /* ── CERTIFICATIONS ─────────────────────────────────────── */
+    /*CERTIFICATIONS*/
     #certs {}
     .cert-row {
       border-top: 1px solid var(--border);
